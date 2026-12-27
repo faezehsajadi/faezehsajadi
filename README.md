@@ -27,6 +27,14 @@ The research examines how cryptographic design choices affect the security, reso
 
 The published work spans benchmarking of post-quantum signature schemes, a quantum-risk analysis of 78,587 cryptography-related CVEs, and a systematic review of post-quantum migration constraints.
 
+## Conference presentation — awaiting publication
+
+- **From Measuring Quantum Risk to Acting on It: A QRI-Driven Defence Framework for Blockchain Signatures** — presented at AISMA-2026, Stavropol, Russia (20–25 October 2026).
+- Proceedings: *AISMA-2026: International Workshop on Advanced Information Security Management and Applications*, Springer Cham, Lecture Notes in Networks and Systems (LNNS), vol. 2355.
+- Proceedings release scheduled by the publisher: 24 February 2027. Print ISBN: 978-3-032-45743-1; eBook ISBN: 978-3-032-45744-8.
+- Status: presented; publication pending. Individual chapter DOI and page range not yet verified.
+- [Official conference report (NCFU)](https://eng.ncfu.ru/all-news/aisma-2026-v-skfu-zavershilsya-seminar-posvyashchyennyy-dialogu-nauki-i-praktiki/)
+
 ## Public projects
 
 | Repository | Focus |
