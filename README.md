@@ -23,7 +23,7 @@ The research examines how cryptographic design choices affect the security, reso
 | 2026 | [Comparative Performance Analysis of NIST-Selected Post-Quantum Signature Schemes for Distributed Ledger Technology](https://doi.org/10.3390/sci8110340) | *Sci*, 8(11), 340 |
 | 2026 | [A Quantum Risk Index for Cryptographic CVEs: Empirical Evidence from the National Vulnerability Database, 2016–2026](https://doi.org/10.3390/computers15080495) | *Computers*, 15(8), 495 |
 | 2026 | [Post-Quantum Transition in Blockchain Architectures: A Systematic Review of Cross-Layer Security, Performance, and Governance Constraints](https://doi.org/10.3390/technologies14060367) | *Technologies*, 14(6), 367 |
-| 2026 | Quantifying the Imminence of Harvest-Now-Decrypt-Later Threats (with Evgeniya Ishchukova) | Proceedings of the XVII O. B. Makarevich International Scientific and Practical Conference, Southern Federal University |
+| 2026 | Quantifying the Imminence of Harvest-Now-Decrypt-Later Threats (with Evgeniya Ishchukova) | Proceedings of the XVII O. B. Makarevich International Scientific and Practical Conference, Southern Federal University Press, pp. 5–11. ISBN 978-5-9275-5456-0 |
 
 The published work spans benchmarking of post-quantum signature schemes, a quantum-risk analysis of 78,587 cryptography-related CVEs, and a systematic review of post-quantum migration constraints.
 
